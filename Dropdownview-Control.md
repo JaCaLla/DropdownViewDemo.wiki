@@ -3,7 +3,6 @@ This is a simple control that allows see the bottom view by sliding the upper vi
 
 ## Screenshots
 ![](https://github.com/JaCaLla/DropdownViewDemo/blob/6d0035df2ffa2b00b78b81bf98128dd9b57cf5c3/DropdownViewDemo/Screenshots/IMG_3004.PNG)
-
 ![](https://github.com/JaCaLla/DropdownViewDemo/blob/6d0035df2ffa2b00b78b81bf98128dd9b57cf5c3/DropdownViewDemo/Screenshots/IMG_3005.PNG)
 ![](https://github.com/JaCaLla/DropdownViewDemo/blob/6d0035df2ffa2b00b78b81bf98128dd9b57cf5c3/DropdownViewDemo/Screenshots/IMG_3006.PNG)
 
