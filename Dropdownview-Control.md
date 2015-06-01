@@ -10,23 +10,5 @@ This is a simple control that allows see the bottom view by sliding the upper vi
 ## Getting started
 Just extend your viewController from JCDropDownViewController and setup your view controller in the following way
 
-> @interface ViewController(){
-    
-    __weak IBOutlet UIView *svwUpper;
-    __weak IBOutlet UIButton *btnDropDownbutton;
-}
-
-@end
-
-
-@implementation ViewController
-
-
-
-- (void)viewDidLoad {
-    [super viewDidLoad];
-    // Do any additional setup after loading the view, typically from a nib.
-    
-    [super setUpperView:svwUpper button:btnDropDownbutton];
-    
-}
+>[super setUpperView:svwUpper button:btnDropDownbutton];
+   
